@@ -1,0 +1,52 @@
+{
+  "applicationId": "com.yourname.myapp",
+  "version": "1.1.8",
+  "defaultMode": "window",
+  "port": 37241,
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "documentRoot": "/www/",
+  "allowRemoteCreate": true,
+  "modes": {
+    "window": {
+      "title": "ignoboard",
+      "width": 600,
+      "height": 600,
+      "minWidth": 100,
+      "minHeight": 100,
+      "borderless": true, 
+      "transparent": false,
+      "fullScreen": false,
+      "alwaysOnTop": false,
+      "icon": "/www/images/icon.png",
+      "enableInspector": false,
+      "useLogicalPixels": true,
+      "exitProcessOnClose": false
+    }
+  },
+  "arguments": "--disable-gpu",
+  "nativeAllowList": [
+    "app.*",
+    "os.*",
+    "filesystem.*",
+    "window.*",
+    "resources.*",
+    "storage.*",
+    "server.*",
+    "updater.*",
+    "app.restartProcess",
+    "os.open",
+    "os.spawnProcess",
+    "os.updateSpawnedProcess",
+    "filesystem.writeBinaryFile"
+  ],
+  "cli": {
+    "binaryName": "ignoboard",
+    "resourcesPath": "/www/",
+    "extensionsPath": "/extensions/",
+    "clientLibrary": "/www/neutralino.js",
+    "binaryVersion": "6.8.0",
+    "clientVersion": "6.8.0",
+    "applicationIcon": "/www/images/icon.png"
+  }
+}
