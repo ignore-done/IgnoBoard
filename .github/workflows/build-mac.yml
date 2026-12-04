@@ -1,4 +1,4 @@
-name: Build macOS App
+name: Build Neutralino App
 
 on:
   push:
@@ -6,8 +6,8 @@ on:
   workflow_dispatch:
 
 jobs:
-  build-mac:
-    runs-on: macos-latest
+  build-app:
+    runs-on: ubuntu-latest  # 关键修改：改用 Linux 机器，几乎不用排队
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -29,5 +29,5 @@ jobs:
       - name: Upload Built App
         uses: actions/upload-artifact@v4
         with:
-          name: macos-build
+          name: app-build
           path: dist/
